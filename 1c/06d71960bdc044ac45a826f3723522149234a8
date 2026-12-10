@@ -1,0 +1,21 @@
+skills/odoo-graph-runtime-probe/SKILL.md
+  s_09f414ea4fcf0e::t_0b48456d867e3c 3,6,8,12-14,16,18-20,22
+skills/odoo-graph-runtime-probe/references/cli.md
+  s_09f414ea4fcf0e::t_5d08603767e024 1,3,5,11-14,16,18,20-28,30-33,35,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1c06d71960bdc044ac45a826f3723522149234a8",
+  "prompts": {},
+  "sessions": {
+    "s_09f414ea4fcf0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ef4-095d-7563-b572-2f9174dca38f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Haonan Li <mirac10@outlook.com>"
+    }
+  }
+}
