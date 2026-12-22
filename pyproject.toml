@@ -8,7 +8,8 @@ version = "1.9.2"
 description = "Odoo runtime registry reverse-dump + dependency graph analyzer"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "1noryzzz" }]
 classifiers = [
     "Programming Language :: Python :: 3",

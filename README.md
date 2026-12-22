@@ -1,5 +1,7 @@
 # odoo-graph
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Odoo 模块、模型、字段、方法关系分析工具。
 
 它通过 `odoo-bin shell` 读取 `env.registry`，导出 JSONL，再在本地构图查询。
