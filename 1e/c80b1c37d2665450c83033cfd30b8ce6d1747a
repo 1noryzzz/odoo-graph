@@ -1,0 +1,23 @@
+README.md
+  s_5da487f1c088cf::t_3f3e2f86c3a8a2 3-4
+LICENSE
+  s_5da487f1c088cf::t_ec10d6da354e43 1-88
+pyproject.toml
+  s_5da487f1c088cf::t_073cd204dc8849 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ec80b1c37d2665450c83033cfd30b8ce6d1747a",
+  "prompts": {},
+  "sessions": {
+    "s_5da487f1c088cf": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "079ab0c4-1d50-47a5-a371-264af2441977",
+        "model": "headless"
+      },
+      "human_author": "Haonan Li <mirac10@outlook.com>"
+    }
+  }
+}
